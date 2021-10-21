@@ -26,7 +26,7 @@ Saves the player information, grabbed from a specific source
 ```
 Returns a table value of all players on the server, and also returns a table count of all players
 
-## SS.PLayer.SaveAll
+## SS.Player.SaveAll
 ```lua
  SS.Player.SaveAll()
 ```
